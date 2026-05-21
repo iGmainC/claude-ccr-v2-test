@@ -1,0 +1,8 @@
+# deps
+node_modules/
+
+# local sqlite runtime data
+data/
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
